@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Smart Garbage Monitoring</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="header">
+Smart Garbage Monitoring Dashboard
+</div>
+
+<div id="map"></div>
+
+<div class="info">
+
+<p>Distance: <span id="distance"></span></p>
+<p>Fuel Cost: <span id="fuel"></span></p>
+<p>CO2 Emission: <span id="co2"></span></p>
+
+</div>
+
+<div class="chart">
+
+<canvas id="binChart"></canvas>
+
+</div>
+
+<div class="notification">
+
+<h3>Notifications</h3>
+<ul id="alerts"></ul>
+
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
